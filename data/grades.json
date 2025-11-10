@@ -1,0 +1,18 @@
+[
+    {
+        "id": "399690e6da4a",
+        "name": "Melany",
+        "course": "tercero a",
+        "grade": 10,
+        "created_at": "2025-11-10T02:23:15+00:00",
+        "updated_at": null
+    },
+    {
+        "id": "605ab3a0ca8c",
+        "name": "Melany",
+        "course": "tercero a",
+        "grade": 5,
+        "created_at": "2025-11-10T02:23:21+00:00",
+        "updated_at": null
+    }
+]
